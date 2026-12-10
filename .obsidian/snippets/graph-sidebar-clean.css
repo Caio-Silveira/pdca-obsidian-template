@@ -1,0 +1,2 @@
+.mod-right-split .workspace-tabs:has(.workspace-leaf-content[data-type="graph"], .workspace-leaf-content[data-type="localgraph"]) > .workspace-tab-header-container { display: none !important; }
+.mod-right-split .workspace-leaf-content:is([data-type="graph"], [data-type="localgraph"]) > .view-header { display: none !important; }

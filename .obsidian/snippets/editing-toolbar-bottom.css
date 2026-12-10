@@ -1,0 +1,9 @@
+.workspace-leaf-content[data-type="markdown"] .view-content:has(> #editingToolbarModalBar) { display: flex; flex-direction: column; }
+.workspace-leaf-content[data-type="markdown"] .view-content > #editingToolbarModalBar { order: 99; flex: 0 0 auto; }
+.workspace-leaf-content[data-type="markdown"] .view-content > .markdown-source-view { flex: 1; min-height: 0; }
+.workspace-leaf-content[data-type="markdown"] #editingToolbarModalBar { position: relative !important; inset: auto !important; width: fit-content !important; min-width: 0 !important; max-width: calc(100% - 24px); margin: 8px auto 12px !important; padding: 4px 6px !important; flex-wrap: wrap; justify-content: center; --toolbar-icon-size: 15px; }
+body .workspace-leaf-content[data-type="markdown"] #editingToolbarModalBar button[class^="editingToolbarCommand"] { padding: 3px 4px; margin: 1px; }
+
+.theme-dark #editingToolbarModalBar { background: #16161e !important; border-color: transparent !important; box-shadow: none !important; }
+.theme-dark #editingToolbarModalBar button { background-color: transparent; }
+.theme-dark #editingToolbarModalBar button:hover { background-color: #202330 !important; }

@@ -1,0 +1,22 @@
+.theme-dark { --background-primary: #1a1b26; --background-primary-alt: #1a1b26; --background-secondary: #16161e; --background-secondary-alt: #16161e; --background-modifier-border: #000000; --background-modifier-hover: #202330; --background-modifier-active-hover: #202330; --interactive-accent: #7aa2f7; --interactive-accent-hover: #89b4fa; --text-selection: #515c7e4d; --graph-node: #7aa2f7; --graph-node-focused: #bb9af7; --graph-node-unresolved: #f7768e; --graph-node-tag: #9ece6a; --graph-node-attachment: #e0af68; --graph-line: #545c7e; }
+
+.theme-dark { --background-modifier-border-hover: #000; --background-modifier-border-focus: #000; --divider-color: #000; --divider-color-hover: #000; --tab-outline-color: #000; --tab-divider-color: #000; --titlebar-border-color: #000; --table-border-color: #000; --hr-color: #000; }
+.theme-dark .workspace-leaf-resize-handle { background-color: transparent !important; border: 0 !important; }
+
+.theme-dark { --divider-width: 1px; --divider-width-hover: 1px; --border-width: 1px; --tab-outline-width: 1px; }
+.theme-dark .workspace-leaf-resize-handle::after { background: #000 !important; }
+.theme-dark .workspace-split.mod-horizontal > * > .workspace-leaf-resize-handle::after { height: 1px !important; }
+.theme-dark .workspace-split.mod-vertical > * > .workspace-leaf-resize-handle::after { width: 1px !important; }
+
+/* Borderless interface */
+.theme-dark { --background-modifier-border: transparent; --background-modifier-border-hover: transparent; --background-modifier-border-focus: transparent; --divider-color: transparent; --divider-color-hover: transparent; --tab-outline-color: transparent; --tab-divider-color: transparent; --titlebar-border-color: transparent; }
+.theme-dark .workspace-leaf-resize-handle, .theme-dark .workspace-leaf-resize-handle::after { background: transparent !important; border-color: transparent !important; }
+.theme-dark :is(.workspace-split, .workspace-tabs, .workspace-tab-header-container, .workspace-leaf, .view-header, .nav-header, .titlebar, .status-bar, #editingToolbarModalBar) { border-color: transparent !important; box-shadow: none !important; }
+
+.theme-dark .mod-right-split { --background-primary: #16161e; --background-primary-alt: #16161e; background-color: #16161e !important; }
+.theme-dark .mod-right-split :is(.workspace-tabs, .workspace-leaf, .workspace-leaf-content, .view-content, .workspace-tab-header-container, .graph-view, .graph-view-container) { background-color: #16161e !important; }
+
+/* Excalidraw editor only */
+.theme-dark .excalidraw.theme--dark { --color-surface-lowest: #16161e; --color-surface-low: #16161e; --color-surface-mid: #202330; --color-surface-high: #202330; --island-bg-color: #16161e; --default-bg-color: #1a1b26; --color-surface-primary-container: #202330; }
+
+.theme-dark .excalidraw.theme--dark .Island { background-color: #16161e !important; }

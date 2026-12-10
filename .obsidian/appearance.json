@@ -1,0 +1,15 @@
+{
+  "showRibbon": false,
+  "enabledCssSnippets": [
+    "tasks-grid",
+    "hide-reading-properties",
+    "minimal-sidebar",
+    "explorer-bottom-toolbar",
+    "calendar-tab-right",
+    "graph-sidebar-clean",
+    "editing-toolbar-bottom",
+    "tokyo-night-palette"
+  ],
+  "cssTheme": "Minimal",
+  "theme": "obsidian"
+}

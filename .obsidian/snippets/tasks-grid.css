@@ -1,0 +1,7 @@
+ .tasks-grid.markdown-preview-view .markdown-preview-sizer { max-width: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--size-4-4); align-items: stretch; }
+.tasks-grid .markdown-preview-sizer > :not(.el-p) { grid-column: 1 / -1; }
+.tasks-grid .markdown-preview-sizer > .el-p { min-width: 0; border: 1px solid var(--background-modifier-border); border-radius: var(--radius-m); padding: var(--size-4-3); }
+.tasks-grid .markdown-embed { border: 0; padding: 0; margin: 0; }
+.tasks-grid .markdown-embed-title, .tasks-grid .markdown-embed-link { display: none; }
+.tasks-grid .markdown-embed .markdown-preview-sizer { display: block; }
+@media (max-width: 700px) { .tasks-grid.markdown-preview-view .markdown-preview-sizer { display: block; } }

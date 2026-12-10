@@ -1,0 +1,5 @@
+ .mod-right-split .workspace-tab-header-container:has(.workspace-tab-header[data-type="calendar"]) { position: relative; }
+.mod-right-split .workspace-tab-header-container-inner:has(> .workspace-tab-header[data-type="calendar"]) { position: absolute; right: 48px; top: 0; bottom: 0; width: max-content; margin: 0; padding: 0; display: flex; align-items: center; }
+.mod-right-split .workspace-tab-header[data-type="calendar"] { margin: 0; flex: 0 0 auto; }
+
+.mod-right-split .workspace-tab-header[data-type="calendar"], .mod-right-split .workspace-tab-header[data-type="calendar"] .workspace-tab-header-inner { background: transparent !important; box-shadow: none !important; }
