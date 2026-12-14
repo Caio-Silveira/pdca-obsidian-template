@@ -15,3 +15,5 @@
 ## Planejamento técnico
 - [[Requisitos]]
 - [[Stack tecnológica]]
+
+- [[MOCs/OWASP|OWASP]]

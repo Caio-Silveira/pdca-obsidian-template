@@ -18,3 +18,6 @@ Modelo reutilizável de documentação acadêmica.
 - Templates: modelos de notas.
 
 Tags classificam a natureza das notas: #requisito, #decisao, #hipotese, #evidencia, #pesquisa. Não duplicar etapas em tags.
+
+## Metodologias
+- [[MOCs/OWASP|OWASP]]

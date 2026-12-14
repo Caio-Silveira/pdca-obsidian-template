@@ -1,6 +1,6 @@
 {
   "collapse-filter": true,
-  "search": "",
+  "search": "(-path:\"References/OWASP/WSTG-4.2/\" OR path:\"References/OWASP/WSTG-4.2/README.md\")",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -17,6 +17,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.2962962962962963,
+  "scale": 0.1948790954518347,
   "close": true
 }
